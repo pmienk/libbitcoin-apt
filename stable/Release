@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 18 Dec 2026 07:19:43 +0000
+Label: libbitcoin
+Origin: libbitcoin
+Suite: stable
+MD5Sum:
+ 2671a61bc38b50e025ad44db23cacf64             2212 main/binary-amd64/Packages
+ df006bd8130e992a2266d8a9d56787c1              947 main/binary-amd64/Packages.gz
+ e17e1faf47b9e974c20aab1ee221a2b6             2212 main/binary-arm64/Packages
+ e43d763a0582ba5e3a9c525a3e7dcf99              950 main/binary-arm64/Packages.gz
+SHA1:
+ e21c561f3874e40c2cf5eb7764d0fc9c26a10424             2212 main/binary-amd64/Packages
+ 523db46d0f245b05ae912315448a6ddb5fdc2cf7              947 main/binary-amd64/Packages.gz
+ bb30c5d7d1e8e6404b70c82866e66fb2877ccd6f             2212 main/binary-arm64/Packages
+ 35c1ba5dd5a382e54c0c7c83658ff72d4c9b5b11              950 main/binary-arm64/Packages.gz
+SHA256:
+ 44942b7c69469ff07fc54a980fdcf6050655224a4cf14311f68459f8cf012dfe             2212 main/binary-amd64/Packages
+ e947005ad0f88534824075d38c7617572831bf18ddf373b2ec1c178fd40bb52c              947 main/binary-amd64/Packages.gz
+ 148a1f9827caa557444304c6a45cefd817e6e28e666a8adc84567c26be40d2d6             2212 main/binary-arm64/Packages
+ 818de3d5bcc78b0723696339dbd74ea445b9cf3ba31eb0132016415db0ab8f28              950 main/binary-arm64/Packages.gz
+SHA512:
+ 1234476f73bf7f19c251da95aad1bdbffea7c291889755d79bac50e749ead230ee9ce15a028fae1bc166c8ac568fe50c0d173b0cc21091fe7d08bf0de18c6498             2212 main/binary-amd64/Packages
+ 81656dcaf192a39630b0f94aa7b674de5a26a78ba90043adb771dd2f86d0677c9aa7172c7128b13f56ffb742244a6573424566e8ed754691168372f6459fb9ee              947 main/binary-amd64/Packages.gz
+ 442af68da9fe24733e5b393999d6ba37031e2cdccee26116458cbe896b76e5f526a92a542f65431588b4d69d28c60cbf7fda3d8d95679ca6f64b6f480574b0d0             2212 main/binary-arm64/Packages
+ 511ab1d3e7e3d84fff27b87eab23d59908f69ae4e09f481aa45efb1235a38c0210f126fb4a46c2883e36f8f928494ffaa8f28ffa13dd2b5c4c7179ed5c30cb73              950 main/binary-arm64/Packages.gz
