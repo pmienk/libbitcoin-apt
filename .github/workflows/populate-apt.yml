@@ -321,7 +321,7 @@ jobs:
     name: Sign repository
     needs: [ assemble ]
     runs-on: ubuntu-latest
-    environment: release
+    environment: pgp
     permissions:
       contents: read
       actions: read
